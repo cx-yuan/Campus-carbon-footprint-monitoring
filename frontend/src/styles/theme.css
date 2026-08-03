@@ -1,0 +1,29 @@
+/**
+ * 校园碳足迹监测平台 - 主题变量
+ * 淡蓝色系，单主题色
+ */
+
+:root {
+  --color-primary: #a8d8ea;
+  --color-primary-hover: #7fb3d3;
+  --color-bg: #f5f7fa;
+  --color-card: #ffffff;
+  --color-text-primary: #303133;
+  --color-text-regular: #606266;
+  --color-text-secondary: #909399;
+  --color-border: #e4e7ed;
+  --color-border-light: #ebeef5;
+  --el-color-primary: #a8d8ea;
+  --el-color-primary-light-3: #b8e0ee;
+  --el-color-primary-light-5: #c8e8f2;
+  --el-color-primary-light-7: #d8f0f6;
+  --el-color-primary-light-9: #e8f8fa;
+  --el-color-primary-dark-2: #7fb3d3;
+}
+
+/* 分页居中 */
+.pagination-center {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
