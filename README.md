@@ -2,7 +2,7 @@
 
 # 获取方式---本文件是项目的部分文件，有需要可看【煮页】
 
-# 联系🐧: 3660038549
+# 联系🐧: 3660038549（毕业设计-论文）
 
 <br>
 
@@ -62,119 +62,6 @@ MySQL 数据库：建议 MySQL 5.7 或 MySQL 8.0，请提前记录数据库账�
 8、实现预警规则配置、异常检测、异常列表查看与处理；
 9、实现报表中心、数据查询和 Excel 导出相关能力；
 10、实现系统参数、用户权限、操作审计等系统管理功能。
-
-#### 数据库初始化方式
-
-1. 打开 MySQL，创建数据库：
-
-```sql
-CREATE DATABASE campus_carbon DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-```
-
-2. 如需导入完整示例数据，可执行 SQL 脚本：
-
-```bash
-mysql -u root -p campus_carbon < database/campus_carbon.sql
-```
-
-3. 如只需初始化基础表和默认数据，也可在后端依赖安装完成后执行：
-
-```bash
-cd backend
-python run.py init
-```
-
-#### 后端启动方式
-
-1. 进入后端目录：
-
-```bash
-cd backend
-```
-
-2. 复制环境变量配置文件：
-
-```bash
-copy .env.example .env
-```
-
-3. 修改 `.env` 中的数据库连接信息：
-
-```env
-MYSQL_HOST=127.0.0.1
-MYSQL_PORT=3306
-MYSQL_USER=root
-MYSQL_PASSWORD=your-password
-MYSQL_DATABASE=campus_carbon
-```
-
-4. 安装 Python 依赖：
-
-```bash
-pip install -r requirements.txt
-```
-
-5. 启动后端服务：
-
-```bash
-python run.py
-```
-
-6. 后端默认运行地址：`http://127.0.0.1:5000`
-
-常用后端命令：
-
-```bash
-# 初始化基础表和默认数据
-python run.py init
-
-# 同步 ORM 中新增的数据表或预警扩展字段
-python run.py sync
-
-# 生成测试数据
-python run.py testdata
-
-# 生成异常预警演示数据
-python run.py seed-demo
-```
-
-#### 前端启动方式
-
-1. 进入前端目录：
-
-```bash
-cd frontend
-```
-
-2. 安装依赖：
-
-```bash
-npm install
-```
-
-3. 启动开发服务：
-
-```bash
-npm run dev
-```
-
-4. 浏览器访问：`http://localhost:5173`
-
-前端已在 `frontend/vite.config.js` 中配置 `/api` 代理到 `http://127.0.0.1:5000`，本地开发时请先启动后端服务。
-
-如需构建生产包：
-
-```bash
-npm run build
-```
-
-#### 默认后台账号密码
-
-[全校管理员]
-
-账号：`admin`
-
-密码：`admin123`
 
 #### 核心模块
 
